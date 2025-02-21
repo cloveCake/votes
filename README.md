@@ -1,4 +1,4 @@
-### What the code does: 
+# example
 
 
 ### Setup Env
@@ -8,7 +8,7 @@ and create a local ROS workspace.
 ```
 mkdir -p ~/fog_ws/src
 cd ~/fog_ws/src
-git clone git@github.com:KeplerC/gdp-for-ros.git
+git clone git@github.com:KeplerC/example.git
 cd ../
 colcon build
 source install/setup.bash
